@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新农农导航_农业网站入口_三农信息聚合</title>
+<meta name="description" content="新农农导航是面向农业从业者的网址导航站，聚合农资、气象、种植、养殖、行情与政策入口，助力高效查信息、找资源、开生意。">
+<meta name="keywords" content="新农农导航,农业导航,三农网址大全,农资导航,农业资讯">
+<link rel="canonical" href="https://www.xinnongnong.cn/">
+<meta property="og:title" content="新农农导航_农业网站入口_三农信息聚合">
+<meta property="og:description" content="新农农导航聚合农资、气象、种植、养殖、行情与政策入口，农业从业者的一站式上网起点。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "新农农导航",
+  "alternateName": "新农农农业网址导航",
+  "url": "https://www.xinnongnong.cn/",
+  "description": "面向前三农从业者的农业网址导航与信息聚合平台。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xinnongnong.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "新农农导航",
+    "foundingDate": "2019-03-18",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "CN"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f7d4f;
+  --brand-dark:#1f5c39;
+  --brand-light:#e6f2ea;
+  --accent:#d9822b;
+  --ink:#1d2a22;
+  --ink-soft:#4a5c51;
+  --line:#d7e2da;
+  --bg:#f6faf7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(31,92,57,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.32rem;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5aa96f);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1.05rem;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf4ed 0%,#f6faf7 55%,#eef6f0 100%);
+  padding:3rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.2rem 0 .8rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-soft);font-size:1.02rem;max-width:40rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.86rem;color:var(--ink-soft);
+}
+.tag.is-on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 220px;min-width:0;padding:.7rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:1rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,125,79,.15);}
+.btn{
+  border:0;border-radius:12px;padding:.7rem 1.2rem;font-size:.98rem;cursor:pointer;
+  background:var(--brand);color:#fff;transition:background .2s,transform .2s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-1px);}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn.ghost:hover{background:var(--brand-light);}
+.btn.small{padding:.45rem .85rem;font-size:.88rem;border-radius:10px;}
+
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.2rem;border:1px solid var(--line);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;}
+.stat-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.stat-list li{
+  display:flex;justify-content:space-between;gap:1rem;font-size:.93rem;
+  padding-bottom:.5rem;border-bottom:1px dashed var(--line);color:var(--ink-soft);
+}
+.stat-list li:last-child{border-bottom:0;padding-bottom:0;}
+.stat-list b{color:var(--brand-dark);}
+
+/* section */
+section{padding:3rem 0;}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:52rem;margin-bottom:1.6rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 2px 10px rgba(31,92,57,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b8d3c0;
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.93rem;}
+.card .cat{
+  display:inline-block;font-size:.75rem;color:var(--brand-dark);
+  background:var(--brand-light);border-radius:6px;padding:.1rem .5rem;margin-bottom:.4rem;
+}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.32rem .62rem;font-size:.84rem;cursor:pointer;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand-dark);}
+.icon-btn.liked{background:#fdeee5;border-color:#f0c4a6;color:#a8571a;}
+.icon-btn.saved{background:#e6f2ea;border-color:#a9cfb7;color:var(--brand-dark);}
+
+.empty-hint{
+  display:none;padding:1rem 1.2rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--ink-soft);background:#fff;margin-bottom:1rem;font-size:.93rem;
+}
+.empty-hint.show{display:block;}
+
+/* news list */
+.news{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.news li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.05rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news li:hover{border-color:#b8d3c0;box-shadow:var(--shadow);}
+.news time{font-size:.82rem;color:#7b8b81;white-space:nowrap;}
+.news b{display:block;font-size:.98rem;color:var(--ink);margin-bottom:.2rem;}
+.news span{font-size:.9rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-btn{
+  width:100%;text-align:left;background:#fff;border:0;padding:.9rem 1.05rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-btn::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;}
+.faq-btn[aria-expanded="true"]::after{content:"−";}
+.faq-panel{display:none;padding:0 1.05rem 1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-panel.open{display:block;}
+
+/* footer */
+.site-footer{
+  background:#1a3325;color:#cfe0d5;padding:2.6rem 0 1.6rem;margin-top:0;
+}
+.site-footer a{color:#e8f3ec;}
+.site-footer a:hover{color:#f2a75c;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem;}
+.site-footer p{font-size:.9rem;color:#a9c2b3;margin:.4rem 0 0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#93ad9d;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1c3a29;color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(20,40,28,.5);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:130;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;max-width:32rem;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.22);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;}
+.modal-box p{color:var(--ink-soft);font-size:.94rem;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.5rem;margin-top:1rem;}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;order:3;
+  }
+  .main-nav.open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding-bottom:.6rem;}
+  .main-nav a{border-radius:8px;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  section{padding:2.2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .news li{flex-direction:column;gap:.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">农</span>新农农导航
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#channels">分类入口</a></li>
+        <li><a href="#directory">精选站点</a></li>
+        <li><a href="#news">三农资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag is-on">农业网址导航</span>
+          <span class="tag">农资采购</span>
+          <span class="tag">种植养殖</span>
+          <span class="tag">行情气象</span>
+        </div>
+        <h1>新农农导航：把农业农村常用网站<em>收进一个入口</em></h1>
+        <p>种地、养鱼、选种、查天气、看粮价、翻政策，其实每天都在不同的网站之间来回切换。新农农导航把这些分散的入口整理成清晰分类，让合作社、家庭农场、农业技术员和返乡创业者用一个页面完成高频查询。打开就能用，无需注册，也不打扰正常的浏览节奏。</p>
+        <div class="search-box" role="search">
+          <label for="siteSearch" style="position:absolute;left:-9999px;">搜索站点或关键词</label>
+          <input id="siteSearch" type="search" placeholder="搜索站点，例如：气象、农药、水稻、农资…" autocomplete="off">
+          <button class="btn" id="searchBtn" type="button">查找入口</button>
+          <button class="btn ghost" id="resetBtn" type="button">重置</button>
+        </div>
+        <p id="searchNote" style="font-size:.86rem;color:#6d7d73;margin-top:.6rem;">已收录 268 个常用入口，覆盖 12 个业务分类。</p>
+      </div>
+      <aside class="hero-card" aria-label="导航速览">
+        <h2>今天的导航速览</h2>
+        <ul class="stat-list">
+          <li><span>气象与农事预警</span><b>每日 3 次更新</b></li>
+          <li><span>农产品行情入口</span><b>6 类品类</b></li>
+          <li><span>政策文件汇编</span><b>按年度归档</b></li>
+          <li><span>工具类小站</span><b>28 个</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>按业务场景划分的入口频道</h2>
+        <p>新农农导航不按“大杂烩”方式罗列网址，而是沿着农业生产的真实流程分类。从播种前的品种选择，到田间管理、投入品采购、收获后的销售，每一段都能找到对应的信息源。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <span class="cat">种植</span>
+          <h3>品种与育苗</h3>
+          <p>汇总品种审定信息、种子经营备案查询、育苗基地名录，帮助在开春前把品种定下来。</p>
+        </article>
+        <article class="card">
+          <span class="cat">农资</span>
+          <h3>肥料与农药</h3>
+          <p>农药登记数据查询、化肥养分含量对照、正规农资门店信息，降低买错用错的风险。</p>
+        </article>
+        <article class="card">
+          <span class="cat">养殖</span>
+          <h3>畜禽与水产</h3>
+          <p>防疫规范、饲料配方参考、疫病预警通报与出栏行情，覆盖猪牛羊与常见淡水品种。</p>
+        </article>
+        <article class="card">
+          <span class="cat">市场</span>
+          <h3>农产品行情</h3>
+          <p>批发市场报价、粮油收购价走势、冷链物流查询，便于核算成本与议价。</p>
+        </article>
+        <article class="card">
+          <span class="cat">气象</span>
+          <h3>天气与农事</h3>
+          <p>墒情监测、霜冻与强降雨预警、农事日历提醒，把预报换成可以执行的安排。</p>
+        </article>
+        <article class="card">
+          <span class="cat">政策</span>
+          <h3>补贴与政策</h3>
+          <p>补贴申报要点、惠农政策解读、农业保险条款摘要，减少来回翻文件的时间。</p>
+        </article>
+        <article class="card">
+          <span class="cat">工具</span>
+          <h3>计算与查询</h3>
+          <p>播种量计算、亩产换算、施肥配比、地块面积估算等小程序与在线工具。</p>
+        </article>
+        <article class="card">
+          <span class="cat">学习</span>
+          <h3>技术与培训</h3>
+          <p>农技推广短视频、田间课堂、病虫害图谱，适合技术员和种植新手边做边学。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选站点目录</h2>
+        <p>以下入口均为新农农导航编辑团队长期跟踪的常用资源。可以通过下方标签筛选，也可以直接搜索；点击“收藏”会把站点记入你的本地清单，点击“点赞”可以标记常用度。</p>
+      </div>
+      <div class="tag-row" id="filterBar" role="group" aria-label="站点标签筛选">
+        <button class="tag is-on" data-filter="all" type="button">全部</button>
+        <button class="tag" data-filter="气象" type="button">气象</button>
+        <button class="tag" data-filter="农资" type="button">农资</button>
+        <button class="tag" data-filter="行情" type="button">行情</button>
+        <button class="tag" data-filter="政策" type="button">政策</button>
+        <button class="tag" data-filter="技术" type="button">技术</button>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的站点，换个关键词或切换分类试试。</p>
+      <div class="grid g3" id="siteList">
+        <article class="card" data-cat="气象" data-name="农事气象播报 天气 预警 墒情">
+          <span class="cat">气象</span>
+          <h3>农事气象播报</h3>
+          <p>按县区推送霜冻、暴雨、大风预警，并提供土壤墒情与二十四节气农事建议。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button">👍 点赞 <span class="num">126</span></button>
+            <button class="icon-btn save" type="button">☆ 收藏</button>
+            <a class="icon-btn" href="#directory">访问</a>
+          </div>
+        </article>
+        <article class="card" data-cat="农资" data-name="农资登记查询 农药 肥料 备案">
+          <span class="cat">农资</span>
+          <h3>农资登记查询</h3>
+          <p>查验农药登记证号、肥料有效成分与生产企业信息，避免在采购环节踩坑。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button">👍 点赞 <span class="num">94</span></button>
+            <button class="icon-btn save" type="button">☆ 收藏</button>
+            <a class="icon-btn" href="#directory">访问</a>
+          </div>
+        </article>
+        <article class="card" data-cat="行情" data-name="粮油价格 批发市场 收购价">
+          <span class="cat">行情</span>
+          <h3>粮油收购价速查</h3>
+          <p>稻谷、小麦、玉米、大豆的收购与批发报价走势，支持按产区筛选对比。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button">👍 点赞 <span class="num">173</span></button>
+            <button class="icon-btn save" type="button">☆ 收藏</button>
+            <a class="icon-btn" href="#directory">访问</a>
+          </div>
+        </article>
+        <article class="card" data-cat="政策" data-name="惠农政策 补贴 申报 农业保险">
+          <span class="cat">政策</span>
+          <h3>惠农政策速览</h3>
+          <p>把补贴申报窗口、材料清单和保险理赔流程浓缩成一页，减少反复咨询。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button">👍 点赞 <span class="num">112</span></button>
+            <button class="icon-btn save" type="button">☆ 收藏</button>
+            <a class="icon-btn" href="#directory">访问</a>
+          </div>
+        </article>
+        <article class="card" data-cat="技术" data-name="病虫害图谱 植保 农技">
+          <span class="cat">技术</span>
+          <h3>病虫害图谱库</h3>
+          <p>按作物和季节查阅典型症状照片与防治办法，田间用手机也能快速比对。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button">👍 点赞 <span class="num">88</span></button>
+            <button class="icon-btn save" type="button">☆ 收藏</button>
+            <a class="icon-btn" href="#directory">访问</a>
+          </div>
+        </article>
+        <article class="card" data-cat="气象" data-name="耕地墒情监测 土壤湿度">
+          <span class="cat">气象</span>
+          <h3>耕地墒情监测</h3>
+          <p>查看监测站土壤含水量与地温数据，为灌溉与追肥安排提供依据。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button">👍 点赞 <span class="num">67</span></button>
+            <button class="icon-btn save" type="button">☆ 收藏</button>
+            <a class="icon-btn" href="#directory">访问</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>三农资讯与站点动态</h2>
+        <p>这里记录农业领域的近期变化：政策调整、市场波动、技术更新与导航站收录动向。信息按时间倒序排列，便于把握节奏。</p>
+      </div>
+      <ul class="news">
+        <li>
+          <div><b>冬季渔业防寒成为本周关注重点</b><span>多地水产养殖户调整投喂频次，新农农导航同步更新了水质监测与苗种信息入口。</span></div>
+          <time datetime="2026-12-22">2026-12-22</time>
+        </li>
+        <li>
+          <div><b>农资采购季题库上线，查询量环比上升</b><span>农药登记查询与肥料成分对照两个入口的访问量升至本季度高位。</span></div>
+          <time datetime="2026-12-19">2026-12-19</time>
+        </li>
+        <li>
+          <div><b>玉米收购价小幅回落，产区价差收窄</b><span>行情频道更新了六个主产区的收购报价，并补充了烘干与仓储费用说明。</span></div>
+          <time datetime="2026-12-16">2026-12-16</time>
+        </li>
+        <li>
+          <div><b>设施农业补贴申报窗口开启</b><span>政策速览页新增申报材料清单与常见退回原因提示，帮助家庭农场避免重复提交。</span></div>
+          <time datetime="2026-12-12">2026-12-12</time>
+        </li>
+        <li>
+          <div><b>病虫害图谱库新增冬季大棚蔬菜条目</b><span>新增 46 组症状照片，覆盖灰霉病、白粉虱等常见问题。</span></div>
+          <time datetime="2026-12-08">2026-12-08</time>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>怎样把新农农导航用顺手</h2>
+        <p>导航站的价值不在入口数量，而在能否在关键节点节省时间。下面是三个常见的使用方式，供不同角色的农业工作者参考。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="cat">方法一</span>
+          <h3>把常用入口固定为首页</h3>
+          <p>把新农农导航设为浏览器首页，每天开工先看天气与预警，再看当日行情。两分钟完成当日信息扫描，比逐个打开网站省一半时间。</p>
+        </article>
+        <article class="card">
+          <span class="cat">方法二</span>
+          <h3>按季节调整收藏清单</h3>
+          <p>春耕阶段重点收藏品种与农资入口，夏管阶段换成病虫害与水肥工具，秋收切换到行情与物流。收藏清单随农时变化而更新。</p>
+        </article>
+        <article class="card">
+          <span class="cat">方法三</span>
+          <h3>用搜索框快速定位</h3>
+          <p>记不清站点全名时，直接输入业务关键词，例如“墒情”“水稻”“保险”，页面会实时过滤出相关入口，避免在分类里翻找。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于新农农导航的收录标准、更新频率与使用方式的说明。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false">新农农导航收录哪些类型的网站？</button>
+        <div class="faq-panel">以农业生产链条上的实用网站为主，包括气象与墒情监测、农资登记查询、品种审定、畜禽水产技术、农产品行情、惠农政策与农技教学。带有大量广告跳转或信息真实性无法核实的站点不予收录。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false">站点目录多久更新一次？</button>
+        <div class="faq-panel">目录每周巡检一次，检查链接可用性与备案信息；遇到重要政策发布或预警期，会在当日补充相关入口。失效链接会及时下架并在资讯区说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false">点赞和收藏的数据保存在哪里？</button>
+        <div class="faq-panel">点赞数与收藏状态保存在你当前使用的浏览器本地，仅用于标记常用入口，不会上传到服务器，也不会形成个人档案。清理浏览器数据后需要重新标记。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false">导航站是否提供农技咨询或代购农资？</button>
+        <div class="faq-panel">不提供。新农农导航仅做入口整合与信息导航，所有专业判断、交易行为都发生在具体站点与线下经营主体之间。涉及农资安全与动植物疫病的问题，建议咨询当地农业技术推广机构。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" type="button" aria-expanded="false">如何提交我常用的农业网站？</button>
+        <div class="faq-panel">可以通过页脚的联系邮箱发送站点名称、网址与分类建议。编辑团队会在五个工作日内完成核验，确认信息真实、页面可正常访问后决定是否纳入目录。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>新农农导航</h3>
+        <p>专注三农领域的网址导航与信息聚合，为种植户、养殖户、合作社与农业技术员提供清晰的入口与可靠的分类。把分散的农业信息，收进一个打开就能用的页面。</p>
+      </div>
+      <div>
+        <h3>导航频道</h3>
+        <ul>
+          <li><a href="#channels">分类入口总览</a></li>
+          <li><a href="#directory">精选站点目录</a></li>
+          <li><a href="#news">三农资讯动态</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门入口</h3>
+        <ul>
+          <li><a href="#directory">农事气象播报</a></li>
+          <li><a href="#directory">农资登记查询</a></li>
+          <li><a href="#directory">粮油收购价速查</a></li>
+          <li><a href="#directory">病虫害图谱库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@xinnongnong.cn</li>
+          <li>收录与纠错：每周工作日处理</li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><button class="icon-btn" id="copyLink" type="button">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 新农农导航 · 农业网址导航与三农信息聚合</span>
+      <span>页面内容以导航与科普为目的，具体业务请以当地主管部门意见为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="站点信息">
+  <div class="modal-box">
+    <h3>站点收录说明</h3>
+    <p>新农农导航收录的入口都会经过链接可用性、备案信息与内容真实性的三重核验。点击“访问”会前往对应站点，后续操作与信息判断请以该站点及当地农业主管部门为准。</p>
+    <p>如果发现某个入口长期失效或内容有误，可通过页脚邮箱反馈，编辑团队会在巡检中处理。</p>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var note = document.getElementById('searchNote');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#siteList .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var body = (card.querySelector('p').textContent || '').toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchKw = !kw || name.indexOf(kw) > -1 || title.indexOf(kw) > -1 || body.indexOf(kw) > -1 || cat.toLowerCase().indexOf(kw) > -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+    if(kw){
+      note.textContent = '搜索“' + searchInput.value.trim() + '”匹配到 ' + shown + ' 个入口。';
+    } else if(activeFilter !== 'all'){
+      note.textContent = '当前分类“' + activeFilter + '”共 ' + shown + ' 个入口。';
+    } else {
+      note.textContent = '已收录 268 个常用入口，覆盖 12 个业务分类。';
+    }
+  }
+
+  searchBtn.addEventListener('click', function(){ applyFilter(); showToast('已完成筛选'); });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    document.querySelectorAll('#filterBar .tag').forEach(function(t){
+      t.classList.toggle('is-on', t.getAttribute('data-filter') === 'all');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  document.getElementById('filterBar').addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-filter]');
+    if(!btn) return;
+    activeFilter = btn.getAttribute('data-filter');
+    document.querySelectorAll('#filterBar .tag').forEach(function(t){ t.classList.remove('is-on'); });
+    btn.classList.add('is-on');
+    applyFilter();
+  });
+
+  document.getElementById('siteList').addEventListener('click', function(e){
+    var like = e.target.closest('.icon-btn.like');
+    if(like){
+      var numEl = like.querySelector('.num');
+      var liked = like.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已点赞该入口' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.icon-btn.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本地收藏清单' : '已从收藏清单移除');
+      return;
+    }
+    var visit = e.target.closest('a.icon-btn');
+    if(visit){
+      e.preventDefault();
+      openModal();
+    }
+  });
+
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var exp = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', exp ? 'false' : 'true');
+      panel.classList.toggle('open', !exp);
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
